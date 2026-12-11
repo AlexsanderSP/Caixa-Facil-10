@@ -1,0 +1,8 @@
+{
+  "name": "CaixaFácil",
+  "description": "Sistema de gestão financeira, fluxo de caixa, estoque, PDV e controle contábil local-first para empresas, MEI e finanças pessoais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
